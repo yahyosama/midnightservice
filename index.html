@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="preload"
+      href="/node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/node_modules/@fontsource/dm-sans/files/dm-sans-latin-500-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/node_modules/@fontsource/dm-sans/files/dm-sans-latin-700-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Midnight Service — Nigiri</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="stage" inert>
+      <header>
+        <div class="brand">
+          <svg viewBox="0 0 88 56" class="fish" aria-hidden="true">
+            <g
+              fill="none"
+              stroke="currentColor"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M5 31Q23 2 55 18L67 25 81 12 78 27 84 39 67 32Q30 54 5 31ZM30 14l8-8 15 10M37 41l12 6 3-9M24 16Q36 28 25 39M7 31l9 1M38 23l6 9m4-10 6 8"
+              />
+            </g>
+            <circle cx="19" cy="25" r="2.8" />
+          </svg>
+          <span>Midnight<br />Service</span>
+        </div>
+        <button id="menu"><i></i>Menu</button>
+        <button id="bag" aria-label="View order">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 8h16l1 13H3L4 8Zm4 2V6a4 4 0 0 1 8 0v4" /></svg
+          ><span id="count">0</span>
+        </button>
+      </header>
+      <h1>Salmon</h1>
+      <div class="shadow"></div>
+      <div id="scene" role="img" aria-label="Interactive salmon nigiri"></div>
+      <div id="notes" hidden></div>
+      <button id="prev" class="arrow" aria-label="Previous dish">
+        <svg viewBox="0 0 36 36"><path d="M31 18H5m12-12L5 18l12 12" /></svg>
+      </button>
+      <button id="next" class="arrow" aria-label="Next dish">
+        <svg viewBox="0 0 36 36"><path d="M5 18h26M19 6l12 12-12 12" /></svg>
+      </button>
+      <button id="layers" aria-pressed="false">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="m2 7 10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"
+          /></svg
+        ><span>Pull apart</span>
+      </button>
+      <footer>
+        <div aria-live="polite" class="copy">
+          <h2></h2>
+          <p></p>
+        </div>
+        <div class="pager"></div>
+        <div class="buy">
+          <strong></strong>
+          <div id="quantity">
+            <button id="add">Add to order <span>+</span></button>
+            <div id="stepper" hidden>
+              <button id="minus" aria-label="Remove one">−</button
+              ><output></output
+              ><button id="plus" aria-label="Add one">+</button>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <dialog aria-labelledby="paneltitle">
+      <button id="close" aria-label="Close">×</button>
+      <article></article>
+    </dialog>
+    <script type="module" src="/menu.js"></script>
+  </body>
+</html>

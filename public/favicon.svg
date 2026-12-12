@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" color="#fff4d9" fill="currentColor">
+<g transform="translate(0 16) rotate(-12 44 28)">
+            <g
+              fill="none"
+              stroke="currentColor"
+              stroke-width="4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M5 31Q23 2 55 18L67 25 81 12 78 27 84 39 67 32Q30 54 5 31ZM30 14l8-8 15 10M37 41l12 6 3-9M24 16Q36 28 25 39M7 31l9 1M38 23l6 9m4-10 6 8"
+              />
+            </g>
+            <circle cx="19" cy="25" r="2.8" />
+          </g></svg>
